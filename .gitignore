@@ -1,55 +1,30 @@
-# Prerequisites
-*.d
-
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
-
-# Linker output
-*.ilk
-*.map
-*.exp
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
+# Ignore compiled binaries
 *.exe
 *.out
-*.app
-*.i*86
-*.x86_64
-*.hex
+*.o
+*.a
+*.so
+*.dll
 
-# Debug files
+# Ignore generated files
 *.dSYM/
-*.su
-*.idb
-*.pdb
+*.swp
+*~
 
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
+# Ignore editor-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
 
-# debug information files
-*.dwo
+# Ignore build directories
+/build/
+/bin/
+
+#Ignore cmake build files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+.venv/
