@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.15)
 
-project(pi-i2c-magnetometer)
+project(pi-i2c-magnetometer C)
 
 set(CMAKE_C_STANDARD 99)
 # set(LIBRARY_PATH ${CMAKE_CURRENT_SOURCE_DIR}/lib)
@@ -23,4 +23,4 @@ add_executable(pi-i2c-magnetometer
                ${HEADER})
 
 target_include_directories(pi-i2c-magnetometer PUBLIC src lib include)
-# target_link_libraries(pi-i2c-magnetometer ${LIBRARY_NAME})
+target_link_libraries(pi-i2c-magnetometer i2c)
