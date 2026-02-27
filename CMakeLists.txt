@@ -23,4 +23,4 @@ add_executable(pi-i2c-magnetometer
                ${HEADER})
 
 target_include_directories(pi-i2c-magnetometer PUBLIC src lib include)
-target_link_libraries(pi-i2c-magnetometer i2c)
+target_link_libraries(pi-i2c-magnetometer i2c m)

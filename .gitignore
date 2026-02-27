@@ -12,7 +12,9 @@
 *~
 
 # Ignore editor-specific files
-.vscode/
+.vscode/*
+!launch.json
+!tasks.json
 .idea/
 *.sublime-project
 *.sublime-workspace
