@@ -16,7 +16,7 @@ i2cdetect -y 1
 ```
 ![I2C Bus with device detected](docs/images/i2cdetect.png)
 
-Devices are located in /dev/ in Linux. Identify i2c bus number:
+Devices are located in /projects/ in Linux. Identify i2c bus number:
 ```shell
 cd /dev
 ls | grep i2c
@@ -28,6 +28,6 @@ Bus number is 1. Access device with file open method:
 #include <linux/i2c.h> # for 0_RDWR define
 int bus = 1
 char filename[20];
-snprintf{filename, 19, "dev/12c-%d", busNum};
+snprintf{filename, 19, "projects/12c-%d", busNum};
 int i2cBus = open(filename, 0_RDWR);
 ```
